@@ -1,0 +1,3 @@
+Python es un lenguaje muy usado en inteligencia artificial.
+El aprendizaje automático con Python y datos es fundamental.
+La inteligencia y el aprendizaje dependen de los datos.
